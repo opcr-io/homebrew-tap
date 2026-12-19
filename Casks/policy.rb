@@ -4,21 +4,21 @@ cask "policy" do
 
   on_macos do
     on_arm do
-      sha256 "60faee64e258c59b0039580c879ef9c76d76eff798901939c26065cf8294bce1"
+      sha256 "301c297c4052ca0f778f4800882f008e702e332995b9b7fea4e2c2002b4fbe4f"
       url "https://github.com/opcr-io/policy/releases/download/v#{version}/policy_darwin_arm64.zip"
     end
     on_intel do
-      sha256 "5fed4790d8b23d87bb489bb27bea71ca3778a21503bf217862efac8247f36557"
+      sha256 "512847f1f4ba14c63196effab1a9eb65aa947d7167b766e4ff7a223ce3650482"
       url "https://github.com/opcr-io/policy/releases/download/v#{version}/policy_darwin_amd64.zip"
     end
   end
   on_linux do
     on_arm do
-      sha256 "e0438b5d0503e66d6ef5f1b2cdfa126b21f0e658aad9af4ce237ae3ffaaf0f96"
+      sha256 "a5d84147770caa0df6cc93ea9af1efc1ffc18a7d2d2be7cbc6830bd33b33cf65"
       url "https://github.com/opcr-io/policy/releases/download/v#{version}/policy_linux_arm64.zip"
     end
     on_intel do
-      sha256 "428f93f43e0d5196890f0d4e856369b53c757cecb1bf27b34fe63ee804133af5"
+      sha256 "a8c7f6de723ed7ae82cfef72f06f22591f8681d67a139f0ca8b2aece097fc684"
       url "https://github.com/opcr-io/policy/releases/download/v#{version}/policy_linux_amd64.zip"
     end
   end
